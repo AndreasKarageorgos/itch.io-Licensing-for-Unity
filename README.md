@@ -6,6 +6,8 @@ The first time a player starts your game, they log in with their itch.io account
 
 No game can be made uncrackable, and this tool does not try to. Its goal is to make cracking slow and annoying, so your game is not cracked on release day, and to stop one purchased account from being shared freely.
 
+You can combine this code with [Code-Protection-for-Unity](https://github.com/AndreasKarageorgos/Code-Protection-for-Unity).
+
 Supported platforms: Windows and Linux desktop builds. WebGL is not supported.
 
 # What it does
